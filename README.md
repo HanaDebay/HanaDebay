@@ -13,15 +13,13 @@ class HanaDebay {
 
 <p align="center">
   <a href="https://www.linkedin.com/in/hana-debay-372a2434/"><img src="https://img.shields.io/badge/LinkedIn-0f6a63?style=for-the-badge" alt="LinkedIn"></a>
-<p align="center">
   <a href="https://YOUR-PORTFOLIO-ADDRESS"><img src="https://img.shields.io/badge/Portfolio-0f6a63?style=for-the-badge" alt="Portfolio"></a>
   <a href="mailto:hana2024ug@gmail.com"><img src="https://img.shields.io/badge/Email-0f6a63?style=for-the-badge" alt="Email"></a>
 </p>
 
   
   
-  <a href="mailto:hana2024ug@gmail.com"><img src="https://img.shields.io/badge/Email-0f6a63?style=for-the-badge" alt="Email"></a>
-</p>
+
 
 ## Featured projects
 
